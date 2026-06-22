@@ -1,0 +1,16 @@
+body{
+    margin:0;
+    background:#222;
+    text-align:center;
+    color:white;
+    font-family:Arial;
+}
+
+#ui{
+    padding:10px;
+}
+
+canvas{
+    background:#2d8f3a;
+    border:4px solid white;
+}
